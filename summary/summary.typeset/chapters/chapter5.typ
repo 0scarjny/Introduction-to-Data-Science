@@ -76,7 +76,7 @@
   tile[Eigenvector of $lambda_1$][
     First row of $(C - lambda_1 I) u = 0$, with $u = (a, b)$:
     $ (42 - 216.45) a + 84 b = 0 => b = 2.077 a $
-    Take $(1, 2.077)$ and divide by its length 2.305:
+    Take $(1, 2.077)$, divide by its length #box[$sqrt(1^2 + 2.077^2)$]:
     $ u_1 = vec(0.434, 0.901), quad u_2 = vec(0.901, -0.434) $
     Check: $u_1^T u_2 = 0$, right angle.
   ],
