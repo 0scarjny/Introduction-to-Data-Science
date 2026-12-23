@@ -237,6 +237,7 @@ table(R$Y == "-1", pred[, 1] > 0.5)
     - #key(cin)[Input:] one per feature, here $X_1, X_2, X_3$
     - #key(chid)[Hidden:] read `hidden` from left to right. `c(3, 4)` = two layers, 3 then 4 neurons. `hidden = 4` = one layer with 4 neurons.
     - #key(cout)[Output:] one per class (here −1 and 1), or a single one if $Y$ is numeric
+    *Total:* $#text(cin)[3] + #text(chid)[3] + #text(chid)[4] + #text(cout)[2] = 12$ neurons
   ],
   tile[Result][
     #align(center, table(columns: 3, align: center, stroke: 0.4pt + luma(150),
