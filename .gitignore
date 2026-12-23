@@ -1,0 +1,15 @@
+# Ignore everything at the root, except what is listed below
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/summary/
+!/Summary.pdf
+
+# Local PDF exports: GitHub Actions builds /Summary.pdf from the source
+/summary/*.pdf
+
+# Typeset's demo file
+/summary/summary.typeset/typeset-demo.typ
+
+.DS_Store
